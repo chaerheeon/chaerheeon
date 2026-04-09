@@ -13,8 +13,9 @@ I specialize in building AI, LLM services, and efficient backend systems — oft
 3️⃣ **Caffeine Buff** ☕ – Coffee, green tea, anything to fuel my brain before the code crashes.
 
 ## 🔭 What I'm Working On
-- Currently working on [jemyeonso](https://github.com/je-myeon-so/Jemyeonso-AI)
-- Learning **Large Language Models** and advanced AI architectures
+- Currently working on [Pharmaceutical Particle Segmentation AI](https://github.com/chaerheeon/segmentation-ai)
+- Exploring implementing [**Autoresearch**](https://github.com/karpathy/autoresearch)
+- **Large Language Models** and advanced AI architectures
 - Building AI services with Python and FastAPI
 
 ## 🧠 How I Work
